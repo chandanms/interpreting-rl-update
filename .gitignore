@@ -1,0 +1,28 @@
+.venv/
+eval/.venv/
+__pycache__/
+.pytest_cache/
+.env
+
+# downloaded or rebuilt from the datasets
+models/
+activations/
+data/generated/
+data/gsm1k_solutions.jsonl
+
+# large results, and results that contain dataset text
+results/olmes/
+results/traces/
+results/*_smoke*
+results/**/*_smoke.json
+results/labels/calls_*.jsonl
+results/firing_damage/tokens/
+results/firing_damage/firings.npz
+results/directions/bases.pt
+results/neuron_masks/teacher.pt
+results/neuron_masks/scores.npz
+results/strong_firings/*.jsonl
+results/strong_firings/cutoffs.pt
+results/strong_firings/strong_rate.npy
+figures/fig1.html
+figures/fig2.html

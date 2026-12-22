@@ -1,0 +1,786 @@
+{
+ "0.self_attn.q_proj": {
+  "k": 65,
+  "k_post": 65,
+  "energy": 0.003943096424475293,
+  "energy_selected": 0.0022285659329006067,
+  "energy_top16": 0.0015807720158920828
+ },
+ "0.self_attn.k_proj": {
+  "k": 57,
+  "k_post": 57,
+  "energy": 0.004869876624005156,
+  "energy_selected": 0.003001177289771552,
+  "energy_top16": 0.002335070852456335
+ },
+ "0.self_attn.v_proj": {
+  "k": 70,
+  "k_post": 70,
+  "energy": 0.00622254882387334,
+  "energy_selected": 0.0024910148880494098,
+  "energy_top16": 0.0014472060663759598
+ },
+ "0.self_attn.o_proj": {
+  "k": 67,
+  "k_post": 67,
+  "energy": 0.006372414051841066,
+  "energy_selected": 0.0023797678068098334,
+  "energy_top16": 0.001399508217748798
+ },
+ "0.mlp.gate_proj": {
+  "k": 105,
+  "k_post": 105,
+  "energy": 0.02473757432073331,
+  "energy_selected": 0.008376583085052434,
+  "energy_top16": 0.00442448784540349
+ },
+ "0.mlp.up_proj": {
+  "k": 113,
+  "k_post": 113,
+  "energy": 0.025486592692085388,
+  "energy_selected": 0.009150174755016758,
+  "energy_top16": 0.004709152122319015
+ },
+ "0.mlp.down_proj": {
+  "k": 112,
+  "k_post": 112,
+  "energy": 0.025358598401706837,
+  "energy_selected": 0.00823877542624727,
+  "energy_top16": 0.003966227822005578
+ },
+ "1.self_attn.q_proj": {
+  "k": 70,
+  "k_post": 70,
+  "energy": 0.005415549095294485,
+  "energy_selected": 0.002695068484829898,
+  "energy_top16": 0.001750412267222572
+ },
+ "1.self_attn.k_proj": {
+  "k": 61,
+  "k_post": 61,
+  "energy": 0.006044428610958379,
+  "energy_selected": 0.0033102562011242563,
+  "energy_top16": 0.002427955113439198
+ },
+ "1.self_attn.v_proj": {
+  "k": 67,
+  "k_post": 67,
+  "energy": 0.007065488061109212,
+  "energy_selected": 0.00308889480577754,
+  "energy_top16": 0.0019437730063790932
+ },
+ "1.self_attn.o_proj": {
+  "k": 67,
+  "k_post": 67,
+  "energy": 0.006930716861758929,
+  "energy_selected": 0.0028896223698329855,
+  "energy_top16": 0.0017969612045743238
+ },
+ "1.mlp.gate_proj": {
+  "k": 99,
+  "k_post": 99,
+  "energy": 0.025071565811713256,
+  "energy_selected": 0.00824665793379562,
+  "energy_top16": 0.004565542098415333
+ },
+ "1.mlp.up_proj": {
+  "k": 107,
+  "k_post": 107,
+  "energy": 0.026165095412968055,
+  "energy_selected": 0.0093157085173118,
+  "energy_top16": 0.004989428983502578
+ },
+ "1.mlp.down_proj": {
+  "k": 107,
+  "k_post": 107,
+  "energy": 0.026176046022879925,
+  "energy_selected": 0.008693308288684866,
+  "energy_top16": 0.004530258325503498
+ },
+ "2.self_attn.q_proj": {
+  "k": 74,
+  "k_post": 74,
+  "energy": 0.006026912400715029,
+  "energy_selected": 0.002817238085976543,
+  "energy_top16": 0.0016632660175761713
+ },
+ "2.self_attn.k_proj": {
+  "k": 72,
+  "k_post": 72,
+  "energy": 0.006382002457276,
+  "energy_selected": 0.003201055658472231,
+  "energy_top16": 0.0019604066703319935
+ },
+ "2.self_attn.v_proj": {
+  "k": 68,
+  "k_post": 68,
+  "energy": 0.006759490174759237,
+  "energy_selected": 0.002720851852686526,
+  "energy_top16": 0.0016171090187477438
+ },
+ "2.self_attn.o_proj": {
+  "k": 66,
+  "k_post": 66,
+  "energy": 0.006681972569215607,
+  "energy_selected": 0.0026636618266574034,
+  "energy_top16": 0.0016425484795657475
+ },
+ "2.mlp.gate_proj": {
+  "k": 97,
+  "k_post": 97,
+  "energy": 0.023875993398349418,
+  "energy_selected": 0.007230189147773507,
+  "energy_top16": 0.003908835011508961
+ },
+ "2.mlp.up_proj": {
+  "k": 108,
+  "k_post": 108,
+  "energy": 0.02582848297332773,
+  "energy_selected": 0.00906725531248793,
+  "energy_top16": 0.00473470759926408
+ },
+ "2.mlp.down_proj": {
+  "k": 113,
+  "k_post": 113,
+  "energy": 0.02602407137299801,
+  "energy_selected": 0.008734151859817131,
+  "energy_top16": 0.004297067367844011
+ },
+ "3.self_attn.q_proj": {
+  "k": 71,
+  "k_post": 71,
+  "energy": 0.006062109207824474,
+  "energy_selected": 0.0026716207713028866,
+  "energy_top16": 0.0016365937771150535
+ },
+ "3.self_attn.k_proj": {
+  "k": 71,
+  "k_post": 71,
+  "energy": 0.006503680526936231,
+  "energy_selected": 0.00303107954645013,
+  "energy_top16": 0.0018882127641726882
+ },
+ "3.self_attn.v_proj": {
+  "k": 65,
+  "k_post": 65,
+  "energy": 0.0068944604499139054,
+  "energy_selected": 0.002773226282892395,
+  "energy_top16": 0.0017085154583694855
+ },
+ "3.self_attn.o_proj": {
+  "k": 61,
+  "k_post": 61,
+  "energy": 0.007039488635998763,
+  "energy_selected": 0.0028481083286126096,
+  "energy_top16": 0.0018636590223435282
+ },
+ "3.mlp.gate_proj": {
+  "k": 95,
+  "k_post": 95,
+  "energy": 0.023994360889688024,
+  "energy_selected": 0.0074271257168249645,
+  "energy_top16": 0.004147203644952148
+ },
+ "3.mlp.up_proj": {
+  "k": 107,
+  "k_post": 107,
+  "energy": 0.026999053780727745,
+  "energy_selected": 0.01023124547370187,
+  "energy_top16": 0.005625452053778791
+ },
+ "3.mlp.down_proj": {
+  "k": 106,
+  "k_post": 106,
+  "energy": 0.027518789667214036,
+  "energy_selected": 0.009842060801628846,
+  "energy_top16": 0.005340487880608195
+ },
+ "4.self_attn.q_proj": {
+  "k": 66,
+  "k_post": 66,
+  "energy": 0.006109831055562175,
+  "energy_selected": 0.0030708581687378476,
+  "energy_top16": 0.0020926567156592767
+ },
+ "4.self_attn.k_proj": {
+  "k": 64,
+  "k_post": 64,
+  "energy": 0.006336135173768883,
+  "energy_selected": 0.003344431691144468,
+  "energy_top16": 0.002252327912833628
+ },
+ "4.self_attn.v_proj": {
+  "k": 62,
+  "k_post": 62,
+  "energy": 0.007190477399493509,
+  "energy_selected": 0.0032078257633596677,
+  "energy_top16": 0.0021625047250069715
+ },
+ "4.self_attn.o_proj": {
+  "k": 61,
+  "k_post": 61,
+  "energy": 0.007025614648087829,
+  "energy_selected": 0.0030813585221149647,
+  "energy_top16": 0.0021108045039811667
+ },
+ "4.mlp.gate_proj": {
+  "k": 98,
+  "k_post": 98,
+  "energy": 0.0263355991520509,
+  "energy_selected": 0.009431318272365558,
+  "energy_top16": 0.005457550895248755
+ },
+ "4.mlp.up_proj": {
+  "k": 102,
+  "k_post": 102,
+  "energy": 0.028209836856969192,
+  "energy_selected": 0.011251974710611519,
+  "energy_top16": 0.006533359238560882
+ },
+ "4.mlp.down_proj": {
+  "k": 110,
+  "k_post": 110,
+  "energy": 0.028677522135394633,
+  "energy_selected": 0.010993863816329632,
+  "energy_top16": 0.006022847760421418
+ },
+ "5.self_attn.q_proj": {
+  "k": 65,
+  "k_post": 65,
+  "energy": 0.006784982606948065,
+  "energy_selected": 0.003435910898658452,
+  "energy_top16": 0.002330212113215502
+ },
+ "5.self_attn.k_proj": {
+  "k": 63,
+  "k_post": 63,
+  "energy": 0.007510792073375333,
+  "energy_selected": 0.004158545987018571,
+  "energy_top16": 0.002938543071554972
+ },
+ "5.self_attn.v_proj": {
+  "k": 63,
+  "k_post": 63,
+  "energy": 0.007208454107441282,
+  "energy_selected": 0.0031801370289702923,
+  "energy_top16": 0.002095176720819947
+ },
+ "5.self_attn.o_proj": {
+  "k": 62,
+  "k_post": 62,
+  "energy": 0.0072080127349227795,
+  "energy_selected": 0.003162201027243467,
+  "energy_top16": 0.002146383031862389
+ },
+ "5.mlp.gate_proj": {
+  "k": 97,
+  "k_post": 97,
+  "energy": 0.025689998320838268,
+  "energy_selected": 0.00913606259649418,
+  "energy_top16": 0.005339378258617306
+ },
+ "5.mlp.up_proj": {
+  "k": 109,
+  "k_post": 109,
+  "energy": 0.028141623769734173,
+  "energy_selected": 0.011577909393962539,
+  "energy_top16": 0.006538318116966039
+ },
+ "5.mlp.down_proj": {
+  "k": 113,
+  "k_post": 113,
+  "energy": 0.028226095025400973,
+  "energy_selected": 0.010943777213159131,
+  "energy_top16": 0.005857622544675999
+ },
+ "6.self_attn.q_proj": {
+  "k": 75,
+  "k_post": 75,
+  "energy": 0.006027091214469407,
+  "energy_selected": 0.002804016000628115,
+  "energy_top16": 0.0016590745061865434
+ },
+ "6.self_attn.k_proj": {
+  "k": 70,
+  "k_post": 70,
+  "energy": 0.006371579160187713,
+  "energy_selected": 0.0031660420455765096,
+  "energy_top16": 0.0019491401815455733
+ },
+ "6.self_attn.v_proj": {
+  "k": 70,
+  "k_post": 70,
+  "energy": 0.006801360653777482,
+  "energy_selected": 0.002926019470732275,
+  "energy_top16": 0.0017856413196874186
+ },
+ "6.self_attn.o_proj": {
+  "k": 68,
+  "k_post": 68,
+  "energy": 0.007045342860181514,
+  "energy_selected": 0.0030431771984659774,
+  "energy_top16": 0.0019264802615244388
+ },
+ "6.mlp.gate_proj": {
+  "k": 101,
+  "k_post": 101,
+  "energy": 0.027090271565371513,
+  "energy_selected": 0.010313492933520177,
+  "energy_top16": 0.005965121244914476
+ },
+ "6.mlp.up_proj": {
+  "k": 110,
+  "k_post": 110,
+  "energy": 0.028932126186163084,
+  "energy_selected": 0.012192157237337404,
+  "energy_top16": 0.006898748311641758
+ },
+ "6.mlp.down_proj": {
+  "k": 111,
+  "k_post": 111,
+  "energy": 0.028934071788151612,
+  "energy_selected": 0.011331903879751477,
+  "energy_top16": 0.006093809497914722
+ },
+ "7.self_attn.q_proj": {
+  "k": 64,
+  "k_post": 64,
+  "energy": 0.007272114492408956,
+  "energy_selected": 0.0036710506014366075,
+  "energy_top16": 0.002571043309470016
+ },
+ "7.self_attn.k_proj": {
+  "k": 60,
+  "k_post": 60,
+  "energy": 0.008252598322800076,
+  "energy_selected": 0.004491015768607925,
+  "energy_top16": 0.0032677774125914813
+ },
+ "7.self_attn.v_proj": {
+  "k": 67,
+  "k_post": 67,
+  "energy": 0.007253939186477154,
+  "energy_selected": 0.003210965940340881,
+  "energy_top16": 0.0020660614639734154
+ },
+ "7.self_attn.o_proj": {
+  "k": 66,
+  "k_post": 66,
+  "energy": 0.007242617237085558,
+  "energy_selected": 0.0031630066838639883,
+  "energy_top16": 0.0020141966529078825
+ },
+ "7.mlp.gate_proj": {
+  "k": 103,
+  "k_post": 103,
+  "energy": 0.02551333604092413,
+  "energy_selected": 0.009177884626459965,
+  "energy_top16": 0.005053671052186663
+ },
+ "7.mlp.up_proj": {
+  "k": 114,
+  "k_post": 114,
+  "energy": 0.02746503929168474,
+  "energy_selected": 0.011141654750628935,
+  "energy_top16": 0.00594743336481348
+ },
+ "7.mlp.down_proj": {
+  "k": 119,
+  "k_post": 119,
+  "energy": 0.02774416941727126,
+  "energy_selected": 0.010967440310495603,
+  "energy_top16": 0.005541392373274047
+ },
+ "8.self_attn.q_proj": {
+  "k": 64,
+  "k_post": 64,
+  "energy": 0.006818777211690946,
+  "energy_selected": 0.0032420361713600236,
+  "energy_top16": 0.002210600424616351
+ },
+ "8.self_attn.k_proj": {
+  "k": 63,
+  "k_post": 63,
+  "energy": 0.007528160753938961,
+  "energy_selected": 0.0039164927986927766,
+  "energy_top16": 0.0026480218695529465
+ },
+ "8.self_attn.v_proj": {
+  "k": 66,
+  "k_post": 66,
+  "energy": 0.0070101317977885515,
+  "energy_selected": 0.003202254152070053,
+  "energy_top16": 0.0020766323015836688
+ },
+ "8.self_attn.o_proj": {
+  "k": 65,
+  "k_post": 65,
+  "energy": 0.007172170091122059,
+  "energy_selected": 0.0032677042956986047,
+  "energy_top16": 0.002140322094193537
+ },
+ "8.mlp.gate_proj": {
+  "k": 107,
+  "k_post": 107,
+  "energy": 0.02571369919890353,
+  "energy_selected": 0.009541133262251105,
+  "energy_top16": 0.005172439223351044
+ },
+ "8.mlp.up_proj": {
+  "k": 114,
+  "k_post": 114,
+  "energy": 0.027000266692163048,
+  "energy_selected": 0.010818127349623136,
+  "energy_top16": 0.005735162472691931
+ },
+ "8.mlp.down_proj": {
+  "k": 120,
+  "k_post": 120,
+  "energy": 0.027030469900828368,
+  "energy_selected": 0.01029803092952343,
+  "energy_top16": 0.005000114666556287
+ },
+ "9.self_attn.q_proj": {
+  "k": 65,
+  "k_post": 65,
+  "energy": 0.006555976413944397,
+  "energy_selected": 0.0031869722903166042,
+  "energy_top16": 0.0021615944331742055
+ },
+ "9.self_attn.k_proj": {
+  "k": 68,
+  "k_post": 68,
+  "energy": 0.006827310865581312,
+  "energy_selected": 0.003369354810374033,
+  "energy_top16": 0.0020853513667258424
+ },
+ "9.self_attn.v_proj": {
+  "k": 68,
+  "k_post": 68,
+  "energy": 0.006890197490898458,
+  "energy_selected": 0.0029968771468866654,
+  "energy_top16": 0.0018949092678705456
+ },
+ "9.self_attn.o_proj": {
+  "k": 69,
+  "k_post": 69,
+  "energy": 0.006937413397855546,
+  "energy_selected": 0.0029614541175004296,
+  "energy_top16": 0.0018443205323815312
+ },
+ "9.mlp.gate_proj": {
+  "k": 107,
+  "k_post": 107,
+  "energy": 0.025024918819688796,
+  "energy_selected": 0.008992453488898594,
+  "energy_top16": 0.004873292968901056
+ },
+ "9.mlp.up_proj": {
+  "k": 113,
+  "k_post": 113,
+  "energy": 0.026357460161998504,
+  "energy_selected": 0.01026192467784067,
+  "energy_top16": 0.00549985201066186
+ },
+ "9.mlp.down_proj": {
+  "k": 123,
+  "k_post": 123,
+  "energy": 0.02629968699458038,
+  "energy_selected": 0.009966531590924978,
+  "energy_top16": 0.004721113964740736
+ },
+ "10.self_attn.q_proj": {
+  "k": 66,
+  "k_post": 66,
+  "energy": 0.006013136502829972,
+  "energy_selected": 0.0028189150966482415,
+  "energy_top16": 0.0018837929172487958
+ },
+ "10.self_attn.k_proj": {
+  "k": 67,
+  "k_post": 67,
+  "energy": 0.006736719857708212,
+  "energy_selected": 0.003342551202939523,
+  "energy_top16": 0.0021593738490027267
+ },
+ "10.self_attn.v_proj": {
+  "k": 68,
+  "k_post": 68,
+  "energy": 0.006677688382103636,
+  "energy_selected": 0.002848631641736822,
+  "energy_top16": 0.0018066078605871508
+ },
+ "10.self_attn.o_proj": {
+  "k": 69,
+  "k_post": 69,
+  "energy": 0.00663491806884567,
+  "energy_selected": 0.0027322081380991127,
+  "energy_top16": 0.0016529434759140046
+ },
+ "10.mlp.gate_proj": {
+  "k": 110,
+  "k_post": 110,
+  "energy": 0.02385381696667,
+  "energy_selected": 0.008092157299008652,
+  "energy_top16": 0.004116694877454594
+ },
+ "10.mlp.up_proj": {
+  "k": 116,
+  "k_post": 116,
+  "energy": 0.024981640585368357,
+  "energy_selected": 0.009123067673257755,
+  "energy_top16": 0.004606320295502959
+ },
+ "10.mlp.down_proj": {
+  "k": 120,
+  "k_post": 120,
+  "energy": 0.025068089598371205,
+  "energy_selected": 0.008794195400145293,
+  "energy_top16": 0.004102140615232679
+ },
+ "11.self_attn.q_proj": {
+  "k": 70,
+  "k_post": 70,
+  "energy": 0.006229431969870512,
+  "energy_selected": 0.0026062497730577495,
+  "energy_top16": 0.0015578370571484182
+ },
+ "11.self_attn.k_proj": {
+  "k": 70,
+  "k_post": 70,
+  "energy": 0.006471427004092103,
+  "energy_selected": 0.0027078732405228616,
+  "energy_top16": 0.001520432688430285
+ },
+ "11.self_attn.v_proj": {
+  "k": 70,
+  "k_post": 70,
+  "energy": 0.006276609324247098,
+  "energy_selected": 0.0024573725194115283,
+  "energy_top16": 0.0014729090667095883
+ },
+ "11.self_attn.o_proj": {
+  "k": 72,
+  "k_post": 72,
+  "energy": 0.0063515653267489725,
+  "energy_selected": 0.0025245068200878966,
+  "energy_top16": 0.0014783806470644977
+ },
+ "11.mlp.gate_proj": {
+  "k": 113,
+  "k_post": 113,
+  "energy": 0.022585584128293118,
+  "energy_selected": 0.007096050860449836,
+  "energy_top16": 0.003461999753034172
+ },
+ "11.mlp.up_proj": {
+  "k": 118,
+  "k_post": 118,
+  "energy": 0.02368579010953372,
+  "energy_selected": 0.008018684372930313,
+  "energy_top16": 0.0038876898172534946
+ },
+ "11.mlp.down_proj": {
+  "k": 125,
+  "k_post": 125,
+  "energy": 0.024030405762139682,
+  "energy_selected": 0.007990618498619225,
+  "energy_top16": 0.0035555717983654696
+ },
+ "12.self_attn.q_proj": {
+  "k": 74,
+  "k_post": 74,
+  "energy": 0.005983348076933558,
+  "energy_selected": 0.0025075734954015513,
+  "energy_top16": 0.001461467408865134
+ },
+ "12.self_attn.k_proj": {
+  "k": 72,
+  "k_post": 72,
+  "energy": 0.006586992600333553,
+  "energy_selected": 0.002902789352464388,
+  "energy_top16": 0.0017293256812533748
+ },
+ "12.self_attn.v_proj": {
+  "k": 64,
+  "k_post": 64,
+  "energy": 0.006426614815603172,
+  "energy_selected": 0.0025262531969011777,
+  "energy_top16": 0.0016583860556585197
+ },
+ "12.self_attn.o_proj": {
+  "k": 75,
+  "k_post": 75,
+  "energy": 0.0063844560662457235,
+  "energy_selected": 0.0023807895871306634,
+  "energy_top16": 0.0013338295957490089
+ },
+ "12.mlp.gate_proj": {
+  "k": 112,
+  "k_post": 112,
+  "energy": 0.02130358358644792,
+  "energy_selected": 0.005889219320088313,
+  "energy_top16": 0.0026568646432169937
+ },
+ "12.mlp.up_proj": {
+  "k": 120,
+  "k_post": 120,
+  "energy": 0.02261695315853199,
+  "energy_selected": 0.00695956315733209,
+  "energy_top16": 0.003148956973370239
+ },
+ "12.mlp.down_proj": {
+  "k": 122,
+  "k_post": 122,
+  "energy": 0.022977130232006985,
+  "energy_selected": 0.006805942120259732,
+  "energy_top16": 0.002863163311411207
+ },
+ "13.self_attn.q_proj": {
+  "k": 78,
+  "k_post": 78,
+  "energy": 0.005793622676381161,
+  "energy_selected": 0.00230615606852624,
+  "energy_top16": 0.0011838478039078609
+ },
+ "13.self_attn.k_proj": {
+  "k": 74,
+  "k_post": 74,
+  "energy": 0.006065003908916381,
+  "energy_selected": 0.0024445726192071837,
+  "energy_top16": 0.0013343464131227662
+ },
+ "13.self_attn.v_proj": {
+  "k": 66,
+  "k_post": 66,
+  "energy": 0.006345767440326108,
+  "energy_selected": 0.0023183666155121825,
+  "energy_top16": 0.0014419927116635237
+ },
+ "13.self_attn.o_proj": {
+  "k": 73,
+  "k_post": 73,
+  "energy": 0.006469617870799262,
+  "energy_selected": 0.002294362423357006,
+  "energy_top16": 0.0012884515635759586
+ },
+ "13.mlp.gate_proj": {
+  "k": 123,
+  "k_post": 123,
+  "energy": 0.02105891364612022,
+  "energy_selected": 0.0056296366855084125,
+  "energy_top16": 0.0022194031457881294
+ },
+ "13.mlp.up_proj": {
+  "k": 125,
+  "k_post": 125,
+  "energy": 0.02187466156955991,
+  "energy_selected": 0.00615640476398033,
+  "energy_top16": 0.0024958702457740477
+ },
+ "13.mlp.down_proj": {
+  "k": 128,
+  "k_post": 128,
+  "energy": 0.02210342814226276,
+  "energy_selected": 0.006145982359340336,
+  "energy_top16": 0.002318608023573283
+ },
+ "14.self_attn.q_proj": {
+  "k": 77,
+  "k_post": 77,
+  "energy": 0.0055567596806689636,
+  "energy_selected": 0.0021799796548289396,
+  "energy_top16": 0.0011358409426682928
+ },
+ "14.self_attn.k_proj": {
+  "k": 80,
+  "k_post": 80,
+  "energy": 0.005832931402802096,
+  "energy_selected": 0.002270588079206175,
+  "energy_top16": 0.0010765415746896094
+ },
+ "14.self_attn.v_proj": {
+  "k": 66,
+  "k_post": 66,
+  "energy": 0.006098911784424988,
+  "energy_selected": 0.0021050857860226693,
+  "energy_top16": 0.001247506666584141
+ },
+ "14.self_attn.o_proj": {
+  "k": 70,
+  "k_post": 70,
+  "energy": 0.006360330262651873,
+  "energy_selected": 0.0022668164519718953,
+  "energy_top16": 0.0013415205401623661
+ },
+ "14.mlp.gate_proj": {
+  "k": 131,
+  "k_post": 131,
+  "energy": 0.021097252544926205,
+  "energy_selected": 0.005601035072398247,
+  "energy_top16": 0.0019730275279530303
+ },
+ "14.mlp.up_proj": {
+  "k": 132,
+  "k_post": 132,
+  "energy": 0.02120253449376403,
+  "energy_selected": 0.0056972328452143456,
+  "energy_top16": 0.0020139099430520314
+ },
+ "14.mlp.down_proj": {
+  "k": 129,
+  "k_post": 129,
+  "energy": 0.02157738169935862,
+  "energy_selected": 0.005822530931736944,
+  "energy_top16": 0.0021681314229542196
+ },
+ "15.self_attn.q_proj": {
+  "k": 70,
+  "k_post": 70,
+  "energy": 0.005969574834437152,
+  "energy_selected": 0.00258040995495913,
+  "energy_top16": 0.001572395667999202
+ },
+ "15.self_attn.k_proj": {
+  "k": 72,
+  "k_post": 72,
+  "energy": 0.00643593045167383,
+  "energy_selected": 0.002921879336041564,
+  "energy_top16": 0.0017701572131542326
+ },
+ "15.self_attn.v_proj": {
+  "k": 65,
+  "k_post": 65,
+  "energy": 0.006333583573141561,
+  "energy_selected": 0.002348581527889859,
+  "energy_top16": 0.0015007312843005867
+ },
+ "15.self_attn.o_proj": {
+  "k": 67,
+  "k_post": 67,
+  "energy": 0.006485675967353208,
+  "energy_selected": 0.002418022460258274,
+  "energy_top16": 0.0015326423732186486
+ },
+ "15.mlp.gate_proj": {
+  "k": 121,
+  "k_post": 121,
+  "energy": 0.02038088313849,
+  "energy_selected": 0.005179182375650131,
+  "energy_top16": 0.002048438838559674
+ },
+ "15.mlp.up_proj": {
+  "k": 127,
+  "k_post": 127,
+  "energy": 0.02070272403255098,
+  "energy_selected": 0.005531697263763735,
+  "energy_top16": 0.002172025293282096
+ },
+ "15.mlp.down_proj": {
+  "k": 92,
+  "k_post": 92,
+  "energy": 0.021513415031198958,
+  "energy_selected": 0.006907165963068458,
+  "energy_top16": 0.004470877144797261
+ }
+}

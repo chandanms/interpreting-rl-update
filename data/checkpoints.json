@@ -1,0 +1,107 @@
+[
+ {
+  "name": "sft",
+  "repo": "allenai/OLMo-2-0425-1B-SFT",
+  "revision": "main",
+  "step": null,
+  "commit": "0d85a3d037876ce6ac7d4311d994400fc66ac27f"
+ },
+ {
+  "name": "dpo",
+  "repo": "allenai/OLMo-2-0425-1B-DPO",
+  "revision": "main",
+  "step": 0,
+  "commit": "c4b0485961ab24c2433b090f3b922f0913a9290f"
+ },
+ {
+  "name": "rl1_step_0200",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_200",
+  "step": 200,
+  "commit": "b85a22f7df1c1f4616fa569521236642c78863d8"
+ },
+ {
+  "name": "rl1_step_0400",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_400",
+  "step": 400,
+  "commit": "5bea2c2241d4e9b1b1821ee89d4c54ac9099fc1a"
+ },
+ {
+  "name": "rl1_step_0600",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_600",
+  "step": 600,
+  "commit": "dc342cd1442c7c540805c6181fc27aec12460cd0"
+ },
+ {
+  "name": "rl1_step_0800",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_800",
+  "step": 800,
+  "commit": "a116fb45c7685e1ada3320463dd42e965d8659f4"
+ },
+ {
+  "name": "rl1_step_1000",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_1000",
+  "step": 1000,
+  "commit": "3938c5a595246225a79bfcd07cb4bd9984d72e13"
+ },
+ {
+  "name": "rl1_step_1200",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_1200",
+  "step": 1200,
+  "commit": "9f0904d82d97214fded1d537dd7a4aeadb976461"
+ },
+ {
+  "name": "rl1_step_1400",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_1400",
+  "step": 1400,
+  "commit": "fbf49271aa0ad001349389c80beea0a4f5868e09"
+ },
+ {
+  "name": "rl1_step_1600",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_1600",
+  "step": 1600,
+  "commit": "ea10dfcadb6175f0b81f4067110b83bb063487f2"
+ },
+ {
+  "name": "rl1_step_1800",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_1800",
+  "step": 1800,
+  "commit": "505d69a2d7a9d4c4dc0cb9621398d2ba8a0eccef"
+ },
+ {
+  "name": "rl1_step_2000",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_2000",
+  "step": 2000,
+  "commit": "f91e14ba8cb850d70c486cf5d732ccba109ecc06"
+ },
+ {
+  "name": "rl1_step_2200",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_2200",
+  "step": 2200,
+  "commit": "1adac5a1023dfb50939aff52d86bfbb88dba44f3"
+ },
+ {
+  "name": "rl1_step_2400",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_2400",
+  "step": 2400,
+  "commit": "199afe1e4bf78bd9037189ad4c69abfa36543b50"
+ },
+ {
+  "name": "rl1_step_2600",
+  "repo": "allenai/OLMo-2-0425-1B-RLVR1",
+  "revision": "step_2600",
+  "step": 2600,
+  "commit": "bf37756016867cfaf3d54319ba613aedc9b56f3c"
+ }
+]

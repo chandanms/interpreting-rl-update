@@ -1,0 +1,10 @@
+{
+ "gsm1k": {
+  "repo": "ScaleAI/gsm1k",
+  "commit": "bc09569d09a614b9b530edc7f076fb214ac10493"
+ },
+ "no_robots": {
+  "repo": "HuggingFaceH4/no_robots",
+  "commit": "e6f9a4ac5c37faeb744ba9ecf0473184d7f8105b"
+ }
+}

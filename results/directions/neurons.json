@@ -1,0 +1,172 @@
+{
+ "median_neurons_for_half": {
+  "update": 829.0,
+  "random": 837.0
+ },
+ "by_layer": [
+  {
+   "update": {
+    "largest_net_share": 0.05908299807224472,
+    "neurons_for_half": 566.0
+   },
+   "random": {
+    "largest_net_share": 0.07348751903424484,
+    "neurons_for_half": 31.0
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.0739699054256023,
+    "neurons_for_half": 803.0
+   },
+   "random": {
+    "largest_net_share": 0.18448486438082207,
+    "neurons_for_half": 249.0
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.11945530812805288,
+    "neurons_for_half": 832.0
+   },
+   "random": {
+    "largest_net_share": 0.22485063075561224,
+    "neurons_for_half": 787.0
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.09569700715528953,
+    "neurons_for_half": 913.0
+   },
+   "random": {
+    "largest_net_share": 0.1447429831831406,
+    "neurons_for_half": 845.5
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.0857419170642573,
+    "neurons_for_half": 834.5
+   },
+   "random": {
+    "largest_net_share": 0.16554168777208467,
+    "neurons_for_half": 836.5
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.04451107373093342,
+    "neurons_for_half": 952.0
+   },
+   "random": {
+    "largest_net_share": 0.2387395960971539,
+    "neurons_for_half": 906.5
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.04771147983018638,
+    "neurons_for_half": 949.5
+   },
+   "random": {
+    "largest_net_share": 0.19476283732842709,
+    "neurons_for_half": 968.0
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.025081976357021737,
+    "neurons_for_half": 971.0
+   },
+   "random": {
+    "largest_net_share": 0.1713278106048684,
+    "neurons_for_half": 921.0
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.0294798399135954,
+    "neurons_for_half": 905.0
+   },
+   "random": {
+    "largest_net_share": 0.3454516821631957,
+    "neurons_for_half": 823.0
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.04552217251914095,
+    "neurons_for_half": 841.0
+   },
+   "random": {
+    "largest_net_share": 0.18459015728641254,
+    "neurons_for_half": 942.5
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.059886176789732654,
+    "neurons_for_half": 866.5
+   },
+   "random": {
+    "largest_net_share": 0.0954566544035495,
+    "neurons_for_half": 970.5
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.07249821217309732,
+    "neurons_for_half": 784.0
+   },
+   "random": {
+    "largest_net_share": 0.08500045485712275,
+    "neurons_for_half": 939.0
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.14148711437314815,
+    "neurons_for_half": 721.5
+   },
+   "random": {
+    "largest_net_share": 0.10954422575696499,
+    "neurons_for_half": 889.5
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.12386854376776987,
+    "neurons_for_half": 569.0
+   },
+   "random": {
+    "largest_net_share": 0.15319813133998372,
+    "neurons_for_half": 746.0
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.27851171075287384,
+    "neurons_for_half": 342.0
+   },
+   "random": {
+    "largest_net_share": 0.06853374674489356,
+    "neurons_for_half": 570.5
+   }
+  },
+  {
+   "update": {
+    "largest_net_share": 0.08395995604873767,
+    "neurons_for_half": 441.0
+   },
+   "random": {
+    "largest_net_share": 0.06640111644850243,
+    "neurons_for_half": 661.5
+   }
+  }
+ ],
+ "neuron_2915": {
+  "direction": 1,
+  "share": 0.2865793900023399
+ }
+}
